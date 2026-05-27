@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+passlib[bcrypt]
+bcrypt
+python-jose[cryptography]
+pdfplumber
+langchain-text-splitters
+sentence-transformers
+chromadb
+google-generativeai
+python-multipart
+python-dotenv
+pydantic-settings
+email-validator
+aiofiles
